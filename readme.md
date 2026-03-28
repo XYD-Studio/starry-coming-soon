@@ -22,6 +22,6 @@
 1. 克隆本仓库到本地：
    ```bash
    git clone https://github.com/XYD-Studio/starry-coming-soon.git
-```
+    ```
 2. 直接双击打开 `index.html` 文件，即可在浏览器中预览效果。
 3. （可选）如果你使用 VS Code，推荐安装 `Live Server` 插件，右键 `index.html` 选择 "Open with Live Server" 以获得更好的开发体验。
